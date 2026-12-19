@@ -1,0 +1,10 @@
+class Solution {
+    public int isPrefixOfWord(String sentence, String s) {
+     String [] str = sentence.split(" ");
+     System.out.println(s);
+     for (int i =0;i<str.length;i++){
+        if(str[i].startsWith(s)) return i+1;
+     }
+        return -1;
+    }
+}
